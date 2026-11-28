@@ -1,0 +1,79 @@
+{
+  "source": "Ohta (1938), Eqs. (4), (7)-(9) and (17); DOI 10.2534/jjasnaoe1903.1938.63_15",
+  "model": "Infinite plane-stress plate under equibiaxial tension; symmetric collar with free ends and zero axial strain; finite-thickness joint correction from Eq. (7).",
+  "unit": "mm, N, MPa",
+  "cases": [
+    {
+      "label": "Published practical example",
+      "radius": 3810.0,
+      "deck_t": 25.4,
+      "coam_t": 109.21999999999998,
+      "half_height": 889.0,
+      "young_MPa": 206000.0,
+      "poisson": 0.3,
+      "ohta_eq17_hoop_stress_ratio": 1.078483134056465,
+      "levels": [
+        {
+          "intervals": 8,
+          "line_stiffness_N_per_mm2": 1578.2170652247262,
+          "radial_stress_ratio": 0.921582431888361,
+          "hoop_stress_ratio": 1.078417568111639
+        },
+        {
+          "intervals": 16,
+          "line_stiffness_N_per_mm2": 1578.2010195165751,
+          "radial_stress_ratio": 0.921578674877906,
+          "hoop_stress_ratio": 1.078421325122094
+        },
+        {
+          "intervals": 32,
+          "line_stiffness_N_per_mm2": 1578.2000150126298,
+          "radial_stress_ratio": 0.9215784396775514,
+          "hoop_stress_ratio": 1.0784215603224487
+        },
+        {
+          "intervals": 64,
+          "line_stiffness_N_per_mm2": 1578.199952076295,
+          "radial_stress_ratio": 0.9215784249412684,
+          "hoop_stress_ratio": 1.0784215750587316
+        }
+      ]
+    },
+    {
+      "label": "Thin plate, 100 and 50 thickness ratios",
+      "radius": 1000.0,
+      "deck_t": 10.0,
+      "coam_t": 20.0,
+      "half_height": 500.0,
+      "young_MPa": 206000.0,
+      "poisson": 0.3,
+      "ohta_eq17_hoop_stress_ratio": 1.3982490249986435,
+      "levels": [
+        {
+          "intervals": 8,
+          "line_stiffness_N_per_mm2": 1018.5956604889687,
+          "radial_stress_ratio": 0.6019758750844142,
+          "hoop_stress_ratio": 1.3980241249155858
+        },
+        {
+          "intervals": 16,
+          "line_stiffness_N_per_mm2": 1018.1637143368829,
+          "radial_stress_ratio": 0.6018204599057146,
+          "hoop_stress_ratio": 1.3981795400942854
+        },
+        {
+          "intervals": 32,
+          "line_stiffness_N_per_mm2": 1018.1365786140562,
+          "radial_stress_ratio": 0.6018106946906443,
+          "hoop_stress_ratio": 1.3981893053093557
+        },
+        {
+          "intervals": 64,
+          "line_stiffness_N_per_mm2": 1018.1348804843623,
+          "radial_stress_ratio": 0.6018100835852946,
+          "hoop_stress_ratio": 1.3981899164147054
+        }
+      ]
+    }
+  ]
+}

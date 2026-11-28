@@ -2,7 +2,7 @@
 
 Numerical verification data and scripts for *Isogeometric shape optimization of trimmed ship-frame connections using consistent stress sensitivities*.
 
-Version 1.2.1 presents the reviewed files as a browsable directory and updates the dataset citation. The numerical records and verification scripts are identical to version 1.2.0. Browse the files below or download the complete release from Zenodo.
+Version 1.3.0 adds the hatch corner and continuous coaming study. The files can be browsed in the directories below. Zenodo preserves the versioned release.
 
 | Study | Files | What to check |
 |---|---|---|
@@ -14,15 +14,16 @@ Version 1.2.1 presents the reviewed files as a browsable directory and updates t
 | Ship-frame geometry | [shared curve and anchors](data/ship_trace_geometry/) | Geometry of the three design modes, the common curve, and residual bounds on 17 anchored traces for seven design states. |
 | Ship-frame sensitivity and optimization | [ship-frame results](data/ship_corrected/) | Endpoint calibration, gradient partition, support reaction and penalty checks, 8 versus 56 evaluations from the prepared curved design, 6 versus 11 for stationarity from the straight frame, and the separate two-evaluation first feasible design. |
 | Fixed curve and paired finite element checks | [fixed curve comparisons](data/fixed_candidate_fe/) | The shared reference spline, the projected shell regional summaries, the four paired finite element comparisons, and element weights for recalculating window averages. |
+| Hatch corner and continuous coaming | [Hatch data](data/hatch_corner/), [Figure 13 profiles](data/hatch_corner/figure13_stress_profiles.csv), [Table 11 responses](data/hatch_corner/table11_responses.csv) | Five shapes, two mesh sizes, registered face stresses, axial reactions, and forming geometry. |
 
 ## Verification
 
-The [data README](data/README.txt) lists the 12 verification commands and dependencies. The open examples include small calculations that can be solved with the supplied scripts. The ship-frame files record the verified responses, histories and geometry. Generating a new full-frame solution requires the original CAD and solver models. The [checksum list](data/SHA256SUMS.txt) identifies the exact contents of the data directory.
+The [data README](data/README.txt) lists verification commands for the shell and frame studies. The [hatch README](data/hatch_corner/README.md) describes the independent shell reanalyses. The open examples include small calculations that can be solved with the supplied scripts. The ship-frame files record the verified responses, histories and geometry. Generating a new full-frame solution requires the original CAD and solver models. The [checksum list](data/SHA256SUMS.txt) identifies the exact contents of the data directory.
 
 ## Citation
 
-Yuheng Ji, Zhijie Dai, Deyu Wang, Yao Wang, and Chuntong Li (2026). *Replication data for Isogeometric shape optimization of trimmed ship-frame connections using consistent stress sensitivities*. Version 1.2.1. Zenodo.
+Yuheng Ji, Zhijie Dai, Deyu Wang, Yao Wang, and Chuntong Li (2026). *Replication data for Isogeometric shape optimization of trimmed ship-frame connections using consistent stress sensitivities*. Version 1.3.0. Zenodo.
 
-Cite the [version 1.2.1 Zenodo archive](https://zenodo.org/records/24492805) using DOI 10.5281/zenodo.24492805. The [citation file](CITATION.cff) provides the author details.
+Use the version DOI linked from the [GitHub release](https://github.com/yaluji123/iga-ship-frame-shape-optimization-data/releases/tag/v1.3.0) for this snapshot. The [Zenodo concept DOI](https://doi.org/10.5281/zenodo.24490793) links the versions.
 
-The copyright notice and terms for the data and scripts are provided in [LICENSE](LICENSE).
+The [citation file](CITATION.cff) gives the dataset authors. [LICENSE](LICENSE) records the rights terms and historical copyright notice for previously archived material.

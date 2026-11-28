@@ -1,0 +1,268 @@
+{
+  "references": [
+    "https://doi.org/10.14856/wjsna.69.0_199",
+    "https://doi.org/10.14856/wjsna.68.0_191"
+  ],
+  "reference_1985": "Fig. 18 dimensions and elastic properties; Fig. 41 longitudinal section KJ and stress comparison.",
+  "reference_1984": "Fig. 20 displacement applied at AI and Fig. 22 circular-corner edge stress.",
+  "dimensions_mm": {
+    "deck_breadth": 14950.0,
+    "hatch_half_breadth": 7800.0,
+    "cross_deck_half_length": 3645.0,
+    "thickness": 1.0
+  },
+  "material": {
+    "young_MPa": 205939.65,
+    "poisson": 0.3
+  },
+  "boundary": {
+    "left": "u_x=0",
+    "bottom": "u_y=0",
+    "loaded_right": "u_x=2 mm, u_y free"
+  },
+  "results": {
+    "circular_1985": {
+      "published_concentration_factor": 1.87,
+      "levels": [
+        {
+          "arc_axes_mm": [
+            1261.0,
+            1261.0
+          ],
+          "dist_sharp_corner_to_load_edge_mm": 9315.0,
+          "arc_mesh_target_mm": 96,
+          "elements": 2651,
+          "dofs": 10956,
+          "nominal_longitudinal_stress_MPa": 32.62002624713268,
+          "max_tangential_edge_stress_MPa": 59.863302231072524,
+          "max_stress_xy_mm": [
+            4655.833668803344,
+            7774.935972146216
+          ],
+          "concentration_factor": 1.8351702655767956,
+          "relative_free_residual": 2.92913547841322e-13,
+          "horizontal_reaction_imbalance_N": 1.4639226719737053e-08
+        },
+        {
+          "arc_axes_mm": [
+            1261.0,
+            1261.0
+          ],
+          "dist_sharp_corner_to_load_edge_mm": 9315.0,
+          "arc_mesh_target_mm": 48,
+          "elements": 10109,
+          "dofs": 41128,
+          "nominal_longitudinal_stress_MPa": 32.62001895396034,
+          "max_tangential_edge_stress_MPa": 59.82754626634369,
+          "max_stress_xy_mm": [
+            4668.348548415179,
+            7777.403318084976
+          ],
+          "concentration_factor": 1.8340745402626484,
+          "relative_free_residual": 9.045183171225934e-13,
+          "horizontal_reaction_imbalance_N": 4.2171450331807137e-08
+        },
+        {
+          "arc_axes_mm": [
+            1261.0,
+            1261.0
+          ],
+          "dist_sharp_corner_to_load_edge_mm": 9315.0,
+          "arc_mesh_target_mm": 24,
+          "elements": 31354,
+          "dofs": 126642,
+          "nominal_longitudinal_stress_MPa": 32.62001844530289,
+          "max_tangential_edge_stress_MPa": 59.80907967697546,
+          "max_stress_xy_mm": [
+            4670.402180334907,
+            7777.795651735272
+          ],
+          "concentration_factor": 1.8335084566939492,
+          "relative_free_residual": 2.305270509584106e-12,
+          "horizontal_reaction_imbalance_N": 1.540465746074915e-07
+        },
+        {
+          "arc_axes_mm": [
+            1261.0,
+            1261.0
+          ],
+          "dist_sharp_corner_to_load_edge_mm": 9315.0,
+          "arc_mesh_target_mm": 12,
+          "elements": 38699,
+          "dofs": 156236,
+          "nominal_longitudinal_stress_MPa": 32.620018420464206,
+          "max_tangential_edge_stress_MPa": 59.80583480564934,
+          "max_stress_xy_mm": [
+            4669.588298799405,
+            7777.640588507118
+          ],
+          "concentration_factor": 1.8334089832435558,
+          "relative_free_residual": 2.3593827882713508e-12,
+          "horizontal_reaction_imbalance_N": 2.0524021238088608e-07
+        }
+      ]
+    },
+    "elliptical_1985": {
+      "published_concentration_factor": 1.62,
+      "levels": [
+        {
+          "arc_axes_mm": [
+            1261.0,
+            505.7
+          ],
+          "dist_sharp_corner_to_load_edge_mm": 9315.0,
+          "arc_mesh_target_mm": 96,
+          "elements": 2562,
+          "dofs": 10594,
+          "nominal_longitudinal_stress_MPa": 32.53863576760173,
+          "max_tangential_edge_stress_MPa": 51.37495338335032,
+          "max_stress_xy_mm": [
+            4269.6868908718425,
+            7730.897045509987
+          ],
+          "concentration_factor": 1.5788908222914386,
+          "relative_free_residual": 2.798354579296907e-13,
+          "horizontal_reaction_imbalance_N": 1.0622898116707802e-08
+        },
+        {
+          "arc_axes_mm": [
+            1261.0,
+            505.7
+          ],
+          "dist_sharp_corner_to_load_edge_mm": 9315.0,
+          "arc_mesh_target_mm": 48,
+          "elements": 9880,
+          "dofs": 40198,
+          "nominal_longitudinal_stress_MPa": 32.53862293411629,
+          "max_tangential_edge_stress_MPa": 51.34463027201806,
+          "max_stress_xy_mm": [
+            4252.724530215189,
+            7726.847474681697
+          ],
+          "concentration_factor": 1.5779595336895444,
+          "relative_free_residual": 9.273957300812247e-13,
+          "horizontal_reaction_imbalance_N": 4.94765117764473e-09
+        },
+        {
+          "arc_axes_mm": [
+            1261.0,
+            505.7
+          ],
+          "dist_sharp_corner_to_load_edge_mm": 9315.0,
+          "arc_mesh_target_mm": 24,
+          "elements": 30330,
+          "dofs": 122518,
+          "nominal_longitudinal_stress_MPa": 32.5386218759273,
+          "max_tangential_edge_stress_MPa": 51.338106949832735,
+          "max_stress_xy_mm": [
+            4243.8390923040215,
+            7724.668812352973
+          ],
+          "concentration_factor": 1.577759105643428,
+          "relative_free_residual": 2.2650938015034845e-12,
+          "horizontal_reaction_imbalance_N": 1.8312130123376846e-07
+        },
+        {
+          "arc_axes_mm": [
+            1261.0,
+            505.7
+          ],
+          "dist_sharp_corner_to_load_edge_mm": 9315.0,
+          "arc_mesh_target_mm": 12,
+          "elements": 36279,
+          "dofs": 146480,
+          "nominal_longitudinal_stress_MPa": 32.53862180876175,
+          "max_tangential_edge_stress_MPa": 51.335595252177775,
+          "max_stress_xy_mm": [
+            4239.289826621454,
+            7723.537730553178
+          ],
+          "concentration_factor": 1.5776819176267178,
+          "relative_free_residual": 2.3617334330507258e-12,
+          "horizontal_reaction_imbalance_N": 1.8061837181448936e-07
+        }
+      ]
+    },
+    "circular_1984": {
+      "published_concentration_factor": null,
+      "levels": [
+        {
+          "arc_axes_mm": [
+            350.0,
+            350.0
+          ],
+          "dist_sharp_corner_to_load_edge_mm": 3000.0,
+          "arc_mesh_target_mm": 96,
+          "elements": 1726,
+          "dofs": 7170,
+          "nominal_longitudinal_stress_MPa": 64.6979270311146,
+          "max_tangential_edge_stress_MPa": 179.82529850534485,
+          "max_stress_xy_mm": [
+            3910.601924579447,
+            7789.66931942383
+          ],
+          "concentration_factor": 2.779459972788047,
+          "relative_free_residual": 1.2694935346979331e-13,
+          "horizontal_reaction_imbalance_N": 1.1292286217212677e-08
+        },
+        {
+          "arc_axes_mm": [
+            350.0,
+            350.0
+          ],
+          "dist_sharp_corner_to_load_edge_mm": 3000.0,
+          "arc_mesh_target_mm": 48,
+          "elements": 6469,
+          "dofs": 26396,
+          "nominal_longitudinal_stress_MPa": 64.69767061880023,
+          "max_tangential_edge_stress_MPa": 179.6388021013472,
+          "max_stress_xy_mm": [
+            3889.893549823747,
+            7783.845138835843
+          ],
+          "concentration_factor": 2.7765884054741643,
+          "relative_free_residual": 3.74590118399985e-13,
+          "horizontal_reaction_imbalance_N": -1.9208528101444244e-09
+        },
+        {
+          "arc_axes_mm": [
+            350.0,
+            350.0
+          ],
+          "dist_sharp_corner_to_load_edge_mm": 3000.0,
+          "arc_mesh_target_mm": 24,
+          "elements": 19947,
+          "dofs": 80700,
+          "nominal_longitudinal_stress_MPa": 64.69765076467212,
+          "max_tangential_edge_stress_MPa": 179.41421755498547,
+          "max_stress_xy_mm": [
+            3902.1708010855177,
+            7787.465156497461
+          ],
+          "concentration_factor": 2.7731179638589576,
+          "relative_free_residual": 9.432307602022232e-13,
+          "horizontal_reaction_imbalance_N": 9.71485860645771e-08
+        },
+        {
+          "arc_axes_mm": [
+            350.0,
+            350.0
+          ],
+          "dist_sharp_corner_to_load_edge_mm": 3000.0,
+          "arc_mesh_target_mm": 12,
+          "elements": 23794,
+          "dofs": 96182,
+          "nominal_longitudinal_stress_MPa": 64.69764927830856,
+          "max_tangential_edge_stress_MPa": 179.296562477905,
+          "max_stress_xy_mm": [
+            3892.8860067281285,
+            7784.772657354259
+          ],
+          "concentration_factor": 2.77129949044406,
+          "relative_free_residual": 1.0130558149831079e-12,
+          "horizontal_reaction_imbalance_N": 1.864391379058361e-07
+        }
+      ]
+    }
+  }
+}

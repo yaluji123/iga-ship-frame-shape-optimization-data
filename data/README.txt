@@ -41,3 +41,9 @@ CAD and solver models. SHA256SUMS.txt lists the exact archive file checksums.
 Citation and rights
 Use the dataset citation in the repository CITATION.cff. The repository
 LICENSE states the copyright notice and terms for the data and scripts.
+
+Hatch corner and continuous coaming
+See hatch_corner/README.md for the reanalysis of the five shapes.
+table11_responses.csv gives the two mesh responses and input hashes.
+figure13_stress_profiles.csv gives the 410 registered station records.
+The 100 mm and 200 mm limits define the numerical design spaces.

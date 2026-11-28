@@ -1,0 +1,28 @@
+{
+  "shape": [
+    1.079302141157811,
+    0.9265246142542249
+  ],
+  "near_size_mm": 16.25,
+  "elements_deck": 85395,
+  "elements_coaming": 20016,
+  "nodes": 63019,
+  "pcurve_max_gap_mm": 1.4805501083264704e-11,
+  "seat_shift_limit_mm": 100.0,
+  "fit": {
+    "axis_mm": [
+      1360.9999999999995,
+      1168.3475385745776
+    ],
+    "maximum_seating_line_shift_mm": 100.0,
+    "maximum_seating_line_shift_at_q": 1.0,
+    "remaining_seating_line_allowance_mm": 0.0,
+    "minimum_mid_surface_radius_mm": 991.6565807834671,
+    "minimum_radius_at_q": 0.025,
+    "maximum_signed_curvature_per_mm": 0.0,
+    "maximum_signed_curvature_at_q": 1.0,
+    "open_area_of_symmetry_sector_m2": 72.3300870672932,
+    "minimum_deck_map_jacobian": 0.8115377065481797,
+    "conservative_gap_to_cargo_mm": 54.030351565814726
+  }
+}
