@@ -2,11 +2,10 @@ cff-version: 1.2.0
 message: "Please cite this dataset when referring to these numerical records."
 type: dataset
 title: "Replication data for Isogeometric shape optimization of trimmed ship-frame connections using consistent stress sensitivities"
-version: "1.3.0"
+version: "1.4.0"
 repository-code: "https://github.com/yaluji123/iga-ship-frame-shape-optimization-data"
-url: "https://doi.org/10.5281/zenodo.24630285"
-date-released: 2026-11-28
-doi: "10.5281/zenodo.24630285"
+url: "https://doi.org/10.5281/zenodo.24490793"
+date-released: 2026-12-01
 identifiers:
   - type: doi
     value: "10.5281/zenodo.24490793"

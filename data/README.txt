@@ -47,3 +47,5 @@ See hatch_corner/README.md for the reanalysis of the five shapes.
 table11_responses.csv gives the two mesh responses and input hashes.
 figure13_stress_profiles.csv gives the 410 registered station records.
 The 100 mm and 200 mm limits define the numerical design spaces.
+The 90 mm fixed-distance check, deck stresses and replay instructions
+are in hatch_corner/fixed_distance_90mm/.
