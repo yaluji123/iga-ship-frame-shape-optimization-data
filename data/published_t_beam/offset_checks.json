@@ -1,0 +1,30 @@
+{
+  "restart_terminal_offset_m": -1.634868693873269e-10,
+  "restart_normalized_compliance": 0.4745009456543197,
+  "endpoint_normalized_derivative_per_m": -7.030202521179892e-10,
+  "max_reflection_position_defect_m": 6.647514570051749e-18,
+  "max_reflection_compliance_defect_Nmm": 7.105427357601002e-15,
+  "equilibrium_files": 14,
+  "profile": [
+    {
+      "spans": [
+        2,
+        1
+      ],
+      "centered_Nmm": 54.448913031875755,
+      "minus_Nmm": 64.27768217570338,
+      "plus_Nmm": 64.27768217570338,
+      "mean_relative_rise_percent": 18.05135969945555
+    },
+    {
+      "spans": [
+        4,
+        2
+      ],
+      "centered_Nmm": 54.77571830199193,
+      "minus_Nmm": 64.63148389001363,
+      "plus_Nmm": 64.63148389001363,
+      "mean_relative_rise_percent": 17.992946315526993
+    }
+  ]
+}

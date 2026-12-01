@@ -1,0 +1,20 @@
+{
+  "endpoint_response_abs_differences": {
+    "ks_MPa": 1.7033130461641122e-10,
+    "reaction_N": 0.0007646218873560429
+  },
+  "maximum_plan_discrepancy_between_matched_endpoints_mm": 3.5111710961880334e-05,
+  "maximum_plan_discrepancy_adjoint_vs_archived_FE_geometry_mm": 0.02358113743186982,
+  "maximum_plan_discrepancy_difference_vs_archived_FE_geometry_mm": 0.02354602572137697,
+  "maximum_deck_and_coaming_trace_gap_mm": {
+    "adjoint": 0.0,
+    "difference": 0.0
+  },
+  "geometry_sample_range": [
+    -3.264572815474826,
+    5.020931251848027
+  ],
+  "geometry_samples": 4001,
+  "exterior_deck_boundary_loci_fixed": true,
+  "scope": "Computed for sampled corresponding points in plan. Fixed exterior loci permit material stations to move tangentially. The referenced independent FE comparison refers to the archived design."
+}

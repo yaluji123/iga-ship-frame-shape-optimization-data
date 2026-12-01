@@ -9,3 +9,9 @@ The files document the moving web of the flat T-beam in Zhao, Hwang and Chen (20
 - `verify_comparison.py` checks the counts, endpoint stationarity and energy ratios using the archived data. Run it with Python 3.
 
 Both searches begin at a web offset of 0.50 m with the same objective, bounds and optimizer tolerances. Each starts with a new analysis. One structural evaluation comprises assembly, reduced stiffness factorization and equilibrium solution at the specified geometry. The adjoint and diagnostic right-hand sides reuse the factorization at that design. The reference's published results and the number of structural evaluations on the present shell model are separate comparisons.
+
+## Additional offset checks
+
+`offset_observations.json` records the equilibrium responses for the mirrored start, endpoint probes and two-grid offset checks. `offset_checks.json` summarizes them. Check the archived results with:
+
+    python -B check_tbeam_research.py offset_observations.json comparison_results.json

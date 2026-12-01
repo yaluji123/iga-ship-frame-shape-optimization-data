@@ -1,0 +1,43 @@
+{
+  "sample_count": 410,
+  "maximum_error_MPa": 0.0,
+  "definition": "Compare the contributions to the KS exponential sum using both coaming faces. A common shift cancels from all ratios.",
+  "inputs_sha256": {
+    "figure13_stress_profiles.csv": "ac8805e78214d50dcadbbbc2f840b263baf544d7ceae35ce6cdfff540c206cb6",
+    "table11_responses.csv": "04bd63feb43883f628060b67e864f86fcbbdc5cdcbd458ec47d0fc6130aa41f9"
+  },
+  "comparisons": [
+    {
+      "mesh_mm": 32.5,
+      "seat_shift_mm": 100,
+      "KS_drop_axis_to_local_MPa": 2.466559786187233,
+      "deck_term_change_percent": -80.33662316612916,
+      "coaming_term_change_percent": -3.2725182185472934,
+      "axis_deck_fraction": 0.8771130976217963
+    },
+    {
+      "mesh_mm": 32.5,
+      "seat_shift_mm": 200,
+      "KS_drop_axis_to_local_MPa": 2.03906275544567,
+      "deck_term_change_percent": -74.95473233354521,
+      "coaming_term_change_percent": 3.7426724282779045,
+      "axis_deck_fraction": 0.8598285594485278
+    },
+    {
+      "mesh_mm": 16.25,
+      "seat_shift_mm": 100,
+      "KS_drop_axis_to_local_MPa": 2.3191197888488944,
+      "deck_term_change_percent": -80.04201350191506,
+      "coaming_term_change_percent": -0.6843947492940594,
+      "axis_deck_fraction": 0.8562906560518053
+    },
+    {
+      "mesh_mm": 16.25,
+      "seat_shift_mm": 200,
+      "KS_drop_axis_to_local_MPa": 1.9240463626688822,
+      "deck_term_change_percent": -74.36774283084301,
+      "coaming_term_change_percent": 7.377146969232462,
+      "axis_deck_fraction": 0.8461109483863983
+    }
+  ]
+}

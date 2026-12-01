@@ -1,0 +1,264 @@
+{
+  "design": "Web translates in X, flange remains fixed. The shared line is interior to the flange.",
+  "model": "Two 10 m by 2 m bicubic midsurfaces, t=0.10 m, E=10 MPa, nu=0. All translations clamped in first longitudinal row. Downward 1 Pa traction on both surfaces.",
+  "bounds_m": [
+    -0.999,
+    0.999
+  ],
+  "normalization": "Each offset profile divides compliance by its own grid's centered compliance. The restart normalizes by its initial compliance.",
+  "source_executables": {
+    "basic": "0e98f3e35d2034a50ad8f929b9377a1c9224d57cf5bd66d7c0434ecf6fdfb1ce",
+    "refined": "70e842979a1852fb7ecc89ac86d66f79edb33afe6079d580ce9dce8c28d06b04"
+  },
+  "original_comparison_retained": true,
+  "negative_start": {
+    "start_m": -0.5,
+    "endpoint_m": -1.634868693873269e-10,
+    "normalized_endpoint_compliance": 0.4745009456543197,
+    "endpoint_normalized_centered_gradient_per_m": -7.030202521179892e-10,
+    "endpoint_stencil_m": 0.001,
+    "search_evaluations": 5,
+    "endpoint_evaluations": 3,
+    "optimizer_iterations": 5,
+    "search": [
+      {
+        "label": "restart-00",
+        "offset_m": -0.5,
+        "compliance_Nmm": 114.74985146087046,
+        "volume_m3": 4.0,
+        "ks_MPa": 33.21971934329003,
+        "relative_equilibrium_residual": 2.942987398163545e-22,
+        "factorizations": 1,
+        "roles": [
+          "state",
+          "KS_rho_1",
+          "KS_rho_0.2",
+          "compliance",
+          "direct_mode_0"
+        ],
+        "log_sha256": "04497d07f83b0a0c6102aef3ee21b7b3203ade460caed73464aac742475bbcb5",
+        "compliance_gradient_Nmm_per_m": -236.4892764643449,
+        "ks_gradient_MPa_per_m": -0.0012487437480202296
+      },
+      {
+        "label": "restart-01",
+        "offset_m": 0.18697046504089931,
+        "compliance_Nmm": 63.04308700030239,
+        "volume_m3": 4.0,
+        "ks_MPa": 33.21936900861298,
+        "relative_equilibrium_residual": 6.889575935166102e-23,
+        "factorizations": 1,
+        "roles": [
+          "state",
+          "KS_rho_1",
+          "KS_rho_0.2",
+          "compliance",
+          "direct_mode_0"
+        ],
+        "log_sha256": "9aa284e54c2b49e39574969f36ceb2176d502847c3a558926e52b026e7793369",
+        "compliance_gradient_Nmm_per_m": 91.6084452139018,
+        "ks_gradient_MPa_per_m": 0.0008265378103994241
+      },
+      {
+        "label": "restart-02",
+        "offset_m": -0.004839145487220198,
+        "compliance_Nmm": 54.454690673353156,
+        "volume_m3": 4.0,
+        "ks_MPa": 33.219293025851336,
+        "relative_equilibrium_residual": 1.0461871386174112e-22,
+        "factorizations": 1,
+        "roles": [
+          "state",
+          "KS_rho_1",
+          "KS_rho_0.2",
+          "compliance",
+          "direct_mode_0"
+        ],
+        "log_sha256": "12983011ef35408236733db5fd5175a905c703a5ed0aa0a5ec65f18427830590",
+        "compliance_gradient_Nmm_per_m": -2.3878708845068,
+        "ks_gradient_MPa_per_m": -2.1334418045417337e-05
+      },
+      {
+        "label": "restart-03",
+        "offset_m": 3.356233112844411e-05,
+        "compliance_Nmm": 54.448913309794946,
+        "volume_m3": 4.0,
+        "ks_MPa": 33.21929297422122,
+        "relative_equilibrium_residual": 8.522308996164239e-23,
+        "factorizations": 1,
+        "roles": [
+          "state",
+          "KS_rho_1",
+          "KS_rho_0.2",
+          "compliance",
+          "direct_mode_0"
+        ],
+        "log_sha256": "c22b10ece15b0394ddc50d8fcfd15a9e33eab69d6f5a8823e329f8545055215e",
+        "compliance_gradient_Nmm_per_m": 0.01656137568555066,
+        "ks_gradient_MPa_per_m": 1.480384810846843e-07
+      },
+      {
+        "label": "restart-04",
+        "offset_m": -1.634868693873269e-10,
+        "compliance_Nmm": 54.448913031875755,
+        "volume_m3": 4.0,
+        "ks_MPa": 33.21929297421873,
+        "relative_equilibrium_residual": 4.543328277998358e-22,
+        "factorizations": 1,
+        "roles": [
+          "state",
+          "KS_rho_1",
+          "KS_rho_0.2",
+          "compliance",
+          "direct_mode_0"
+        ],
+        "log_sha256": "39308e4df8c825672cac049fbf0bea88edab9ebef495a6d6f3669a998898b374",
+        "compliance_gradient_Nmm_per_m": -8.067283690723768e-08,
+        "ks_gradient_MPa_per_m": -7.197080898587351e-13
+      }
+    ],
+    "independent_endpoint": [
+      {
+        "label": "restart-check-minus",
+        "offset_m": -0.0010000001634868695,
+        "compliance_Nmm": 54.44915975757706,
+        "volume_m3": 4.0,
+        "ks_MPa": 33.21929297642413,
+        "relative_equilibrium_residual": 1.4522187703499044e-22,
+        "factorizations": 1,
+        "roles": [
+          "state"
+        ],
+        "log_sha256": "daba4a59c5fc338ee586366d74d46e6acb1d458b0d4879690b9ceb83f63f0b85"
+      },
+      {
+        "label": "restart-check-center",
+        "offset_m": -1.634868693873269e-10,
+        "compliance_Nmm": 54.448913031875755,
+        "volume_m3": 4.0,
+        "ks_MPa": 33.21929297421873,
+        "relative_equilibrium_residual": 4.543328277998358e-22,
+        "factorizations": 1,
+        "roles": [
+          "state"
+        ],
+        "log_sha256": "f57d671442134f357d71fcc8477b9145212329bfa2c439c9bb8fc1c5e4902c1e"
+      },
+      {
+        "label": "restart-check-plus",
+        "offset_m": 0.0009999998365131306,
+        "compliance_Nmm": 54.449159757415714,
+        "volume_m3": 4.0,
+        "ks_MPa": 33.21929297642413,
+        "relative_equilibrium_residual": 2.4952529285004946e-22,
+        "factorizations": 1,
+        "roles": [
+          "state"
+        ],
+        "log_sha256": "97dc20aa2d3ddac2b58aae9a08155049a0222912287c026b51fd979cf032aabe"
+      }
+    ]
+  },
+  "profiles": [
+    {
+      "span_counts_web_flange": [
+        2,
+        1
+      ],
+      "evaluations": [
+        {
+          "label": "basic-center",
+          "offset_m": 0.0,
+          "compliance_Nmm": 54.448913031875755,
+          "volume_m3": 4.0,
+          "ks_MPa": 33.21929297421874,
+          "relative_equilibrium_residual": 5.2317442021664806e-23,
+          "factorizations": 1,
+          "roles": [
+            "state"
+          ],
+          "log_sha256": "71a2e0e35915ebc785f6fcd66cfcdb3207c45adb367cf3e8bcfcffe758abb9b5"
+        },
+        {
+          "label": "basic-minus",
+          "offset_m": -0.2,
+          "compliance_Nmm": 64.27768217570338,
+          "volume_m3": 4.0,
+          "ks_MPa": 33.21938011645804,
+          "relative_equilibrium_residual": 7.788561589161855e-23,
+          "factorizations": 1,
+          "roles": [
+            "state"
+          ],
+          "log_sha256": "21937c8f9ddbeff8f93d4a3ae8082aa41eeff6b14613dd14cff8bc868412356c"
+        },
+        {
+          "label": "basic-plus",
+          "offset_m": 0.2,
+          "compliance_Nmm": 64.27768217570338,
+          "volume_m3": 4.0,
+          "ks_MPa": 33.21938011645804,
+          "relative_equilibrium_residual": 6.117007242048606e-23,
+          "factorizations": 1,
+          "roles": [
+            "state"
+          ],
+          "log_sha256": "336f507a6c839fd2b22f9fc0557e80b4ea8dfe68b6c1bfb4c0063d0c6b66d350"
+        }
+      ],
+      "mean_compliance_rise_percent": 18.05135969945555,
+      "mirrored_compliance_relative_difference": 0.0,
+      "normalized_symmetric_second_difference_per_m2": 9.025679849727773
+    },
+    {
+      "span_counts_web_flange": [
+        4,
+        2
+      ],
+      "evaluations": [
+        {
+          "label": "refined-center",
+          "offset_m": 0.0,
+          "compliance_Nmm": 54.77571830199193,
+          "volume_m3": 4.0,
+          "ks_MPa": 36.68501007431541,
+          "relative_equilibrium_residual": 7.643302988074042e-23,
+          "factorizations": 1,
+          "roles": [
+            "state"
+          ],
+          "log_sha256": "ba3160ddac89b33eacd9faaa6ef884d199adb8ba0ad53883ad261ce968972790"
+        },
+        {
+          "label": "refined-minus",
+          "offset_m": -0.2,
+          "compliance_Nmm": 64.63148389001363,
+          "volume_m3": 4.0,
+          "ks_MPa": 36.685102024118464,
+          "relative_equilibrium_residual": 4.5436777382320435e-23,
+          "factorizations": 1,
+          "roles": [
+            "state"
+          ],
+          "log_sha256": "f1c254ecff02677827ec81198aafad5349b79e16d1102747500588bc508072d4"
+        },
+        {
+          "label": "refined-plus",
+          "offset_m": 0.2,
+          "compliance_Nmm": 64.63148389001363,
+          "volume_m3": 4.0,
+          "ks_MPa": 36.685102024118464,
+          "relative_equilibrium_residual": 9.025810361740404e-23,
+          "factorizations": 1,
+          "roles": [
+            "state"
+          ],
+          "log_sha256": "61ab11bea5a14800cc9ea5e0ea8953eaa7a583b893e17c035836b6ecc6ec69a3"
+        }
+      ],
+      "mean_compliance_rise_percent": 17.992946315526993,
+      "mirrored_compliance_relative_difference": 0.0,
+      "normalized_symmetric_second_difference_per_m2": 8.996473157763491
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-"""Reproduce the fixed 90 mm hatch sampling check of Section 5.4.2."""
+"""Reproduce the fixed 90 mm hatch sampling check of Section 5.3.2."""
 
 import argparse
 from contextlib import nullcontext

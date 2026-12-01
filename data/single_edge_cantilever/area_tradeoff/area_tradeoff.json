@@ -1,0 +1,92 @@
+{
+  "configuration": "Published geometry, plane strain, clamp and distributed tip load, 14 x 1 projected cubic analysis, same initial shape for each allowance",
+  "baseline_verification": [
+    {
+      "role": "initial",
+      "tip": 0.02154273097688447,
+      "relative_tip_error": 0.0,
+      "relative_gradient_error": 0.0
+    },
+    {
+      "role": "fresh endpoint",
+      "tip": 0.006927335166890112,
+      "relative_tip_error": 0.0,
+      "relative_gradient_error": 0.0
+    }
+  ],
+  "solver_sha256": "b50ac53e3d907e60dc1f7ca9793f777f9e6c4bc024a47b8e46f55f42260fda7c",
+  "source_driver_sha256": "21c649451ec733ef6b9f7d02ff6f7e306857b9c37e8e1c5f9cdc5d4e1cc4a75e",
+  "model_sha256": "f873b84cd276c3c4cc6a1df2e2cd2518f1885654d7836835c3d0b35cfb426151",
+  "independent_fe_sha256": "4876d4d81accf06c149cdbaf0a3d1bd1418147da5262ff2cbe774264ec2c0aef",
+  "cases": [
+    {
+      "area_cap": 180,
+      "area": 180.0,
+      "normalized_tip": 0.5620764752046267,
+      "area_derivative_normalized_tip": -0.008982188139235363,
+      "normalized_stationarity": 9.025215712832324e-07,
+      "states": 16,
+      "heights": [
+        9.04047965203377,
+        8.507008692522433,
+        7.999250043297684,
+        7.264743918693897,
+        6.485065183284241,
+        5.475554547866061,
+        4.524654736815692,
+        2.4418931061648177,
+        1.5000000000000009
+      ],
+      "FE_56x10_normalized_tip": 0.5614707510487028,
+      "FE_56x10_max_right_edge_y": 0.0,
+      "FE_112x16_normalized_tip": 0.5614187050469692,
+      "FE_112x16_max_right_edge_y": 0.0
+    },
+    {
+      "area_cap": 200,
+      "area": 200.0,
+      "normalized_tip": 0.4159696412033626,
+      "area_derivative_normalized_tip": -0.005891799305292128,
+      "normalized_stationarity": 6.217987827128457e-07,
+      "states": 21,
+      "heights": [
+        10.0,
+        9.420641764024918,
+        8.878057507571292,
+        8.081353627518373,
+        7.2178223631296925,
+        6.116363233335123,
+        5.0150796247361775,
+        2.8507215843901785,
+        1.5000000000000004
+      ],
+      "FE_56x10_normalized_tip": 0.41555437458641403,
+      "FE_56x10_max_right_edge_y": 0.0,
+      "FE_112x16_normalized_tip": 0.4155158584802784,
+      "FE_112x16_max_right_edge_y": 0.0
+    },
+    {
+      "area_cap": 220,
+      "area": 220.0,
+      "normalized_tip": 0.3215625342173748,
+      "area_derivative_normalized_tip": -0.003653794513826236,
+      "normalized_stationarity": 1.0420723575294e-06,
+      "states": 23,
+      "heights": [
+        10.0,
+        10.0,
+        9.848133632291809,
+        9.019128088050381,
+        8.142833104265554,
+        6.929536469255059,
+        5.649488656179585,
+        3.3982618528815074,
+        1.5
+      ],
+      "FE_56x10_normalized_tip": 0.321644956824525,
+      "FE_56x10_max_right_edge_y": 0.0,
+      "FE_112x16_normalized_tip": 0.32162967253159275,
+      "FE_112x16_max_right_edge_y": 0.0
+    }
+  ]
+}

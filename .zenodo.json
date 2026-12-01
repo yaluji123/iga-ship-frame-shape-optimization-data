@@ -1,7 +1,7 @@
 {
-  "title": "Replication data for Isogeometric shape optimization of trimmed ship-frame connections using consistent stress sensitivities",
+  "title": "Replication data for Stress-driven isogeometric shape optimization at shell connections in ship structures",
   "upload_type": "dataset",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "creators": [
     {
       "name": "Ji, Yuheng",
@@ -24,7 +24,7 @@
       "affiliation": "State Key Laboratory of Ocean Engineering, Shanghai Jiao Tong University / School of Ocean and Civil Engineering, Shanghai Jiao Tong University"
     }
   ],
-  "description": "<p>Numerical verification data and scripts for stress-driven shape optimization of moving trimmed shell connections. The archive contains manufactured shell results, open-joint models, reconstructions of a single-edge cantilever and a flat T-beam benchmark, and ship-frame records for the corrected endpoint norm, stress recovery, discrete sensitivities, and support-penalty checks.</p><p>The ship-frame evidence includes the matched analytic and central-difference continuation from a common prepared design, the stationarity comparison from a straight frame, a separately selected first-feasible IGA shape, and paired finite element checks at a fixed reference geometry.</p><p>The README indexes the files and verification commands. The small-model scripts reassemble and solve their specified examples. The ship-frame scripts check archived responses and geometry. Solving a new full frame requires the original CAD assembly and compatible solvers.</p><p>Version 1.3.0 adds the linked hatch opening and continuous coaming study in Section 5.4. It includes the initial shape and two design families under 100 mm and 200 mm numerical seat shift limits, the refined isogeometric solutions, ten independent shell models at two mesh sizes, the registered stresses and the source data for Figure 13 and Table 11. The formation geometry and reference checks are documented in the hatch data directory.</p><p>Version 1.4.0 integrates the 90 mm fixed-distance deck stress sampling check with the other hatch data. The same archive contains the ten deck stress fields, replay script, response table, meshes and registered coaming stresses.</p>",
+  "description": "<p>Numerical evidence for shell verification, the single-edge cantilever, the flat T-beam, and the jointly reshaped hatch corner and coaming. The hatch directories include the registered shell finite element results, fixed-distance sampling replay, and matched adjoint and finite difference searches.</p>",
   "access_right": "open",
   "license": "other-closed",
   "keywords": [
@@ -34,7 +34,6 @@
     "moving trimmed interfaces",
     "Nitsche coupling",
     "adjoint sensitivity",
-    "ship frame",
     "hatch corner",
     "coaming"
   ]

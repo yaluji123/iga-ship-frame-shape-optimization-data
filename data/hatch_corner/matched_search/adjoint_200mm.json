@@ -1,0 +1,232 @@
+{
+  "hatch_response_solver_files_sha256": {
+    "hatch_iga.py": "77bf9b11d04e3fc046c4ad14a12d38b0874e29019c8f396c7c78fd5c27750038",
+    "hatch_geometry.py": "f837e2676b1f04e3cadc5b4f9cfc02fe3549c4f6e8cc703be2083668075c721a",
+    "fukuda_reference.py": "367eed55c2726e102b482e43a08dc21bc115f92e945963ec2638a996409af68d"
+  },
+  "seat_shift_limit_mm": 200.0,
+  "discretization_level": 0,
+  "design_family": "local",
+  "relative_reaction_limit": 0.99,
+  "initial_design_coefficients": [
+    1.0,
+    1.0,
+    0.0,
+    0.0
+  ],
+  "step_for_centered_structural_response_difference": 0.0001,
+  "SLSQP_ftol": 1e-09,
+  "base_constraint_stations_per_rounded_segment": 17,
+  "common_curvature_refinement_q": [
+    0.48,
+    0.54,
+    241
+  ],
+  "independent_KKT_tolerance": 1e-06,
+  "counts_scope": "Every actual full equilibrium solve in the search is counted, including the initial state, line search trials, and finite-difference probes. Each arm independently reassembles its endpoint with an adjoint for verification; that extra state is reported separately.",
+  "scheme": "adjoint",
+  "search_states": {
+    "center": 7,
+    "probe": 0
+  },
+  "search_equilibrium_solves": 7,
+  "slsqp_major_iterations": 7,
+  "slsqp_reported_function_evaluations": 7,
+  "starting_state": {
+    "ratio": [
+      1.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    "ks_MPa": 67.25313336335047,
+    "reaction_N": 3581780.534433339,
+    "free_dofs": 1328
+  },
+  "verified_endpoint": {
+    "ratio": [
+      1.1586042823156224,
+      1.025042939021294,
+      -0.08453949099626513,
+      -0.08271797016183893
+    ],
+    "ks_MPa": 61.818516633331974,
+    "reaction_N": 3580834.7646965464,
+    "deck_peak_MPa": 57.75796278088682,
+    "coaming_peak_MPa": 56.11586087491514,
+    "minimum_constraint_margin": -7.962348306555986e-11,
+    "kkt_residual": 2.1411406291422994e-07,
+    "active_rows": [
+      4,
+      8,
+      1315,
+      1316
+    ],
+    "geometry": {
+      "axis_mm": [
+        1460.9999999999998,
+        1292.5791461058518
+      ],
+      "maximum_seating_line_shift_mm": 200.0,
+      "maximum_seating_line_shift_at_q": 1.0,
+      "remaining_seating_line_allowance_mm": 0.0,
+      "minimum_mid_surface_radius_mm": 536.6713177117243,
+      "minimum_radius_at_q": 0.3514183699250263,
+      "maximum_signed_curvature_per_mm": 5.381025038886112e-11,
+      "maximum_signed_curvature_at_q": 0.5062287204681392,
+      "open_area_of_symmetry_sector_m2": 72.33008706729541,
+      "minimum_deck_map_jacobian": 0.5218706819707444,
+      "conservative_gap_to_cargo_mm": 65.16933617472705
+    },
+    "reaction_ratio_to_initial": 0.9997359498362057,
+    "endpoint_source_gradient_error_relative": {
+      "ks_MPa": 0.0,
+      "reaction_N": 0.0
+    },
+    "independent_endpoint_solves": 1
+  },
+  "accepted_iterate_trace": [
+    [
+      1.1092063761454811,
+      1.0733170155271985,
+      -0.07892584917372525,
+      -0.08801669879213966
+    ],
+    [
+      1.1586042823156222,
+      1.0229477135195681,
+      -0.09642727173467386,
+      -0.0711640998583849
+    ],
+    [
+      1.158604282315622,
+      1.0263148244304654,
+      -0.08734917371903068,
+      -0.08157898401128531
+    ],
+    [
+      1.1586042823156222,
+      1.0251037622685784,
+      -0.08465568987408006,
+      -0.08268198779840821
+    ],
+    [
+      1.1586042823156224,
+      1.0250435880571573,
+      -0.08454175015568968,
+      -0.08271662754092894
+    ],
+    [
+      1.1586042823156224,
+      1.025042939021294,
+      -0.08453949099626513,
+      -0.08271797016183893
+    ],
+    [
+      1.1586042823156224,
+      1.025042939021294,
+      -0.08453949099626513,
+      -0.08271797016183893
+    ]
+  ],
+  "physical_search_evaluation_history": [
+    {
+      "x": [
+        1.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      "role": "center",
+      "extra_adjoint": true,
+      "ks_MPa": 67.25313336335047,
+      "reaction_N": 3581780.534433339,
+      "minimum_spectral_gap": 0.06183865824828101,
+      "relative_equilibrium_residual": 1.009811241757276e-14
+    },
+    {
+      "x": [
+        1.1092063761454811,
+        1.0733170155271985,
+        -0.07892584917372525,
+        -0.08801669879213966
+      ],
+      "role": "center",
+      "extra_adjoint": true,
+      "ks_MPa": 62.33757275809122,
+      "reaction_N": 3580783.0312441597,
+      "minimum_spectral_gap": 0.09428920877962431,
+      "relative_equilibrium_residual": 1.0516444717555347e-14
+    },
+    {
+      "x": [
+        1.1586042823156222,
+        1.0229477135195681,
+        -0.09642727173467386,
+        -0.0711640998583849
+      ],
+      "role": "center",
+      "extra_adjoint": true,
+      "ks_MPa": 61.93535964127925,
+      "reaction_N": 3580473.7903199894,
+      "minimum_spectral_gap": 0.169943433205453,
+      "relative_equilibrium_residual": 1.0253981357059259e-14
+    },
+    {
+      "x": [
+        1.158604282315622,
+        1.0263148244304654,
+        -0.08734917371903068,
+        -0.08157898401128531
+      ],
+      "role": "center",
+      "extra_adjoint": true,
+      "ks_MPa": 61.81453981508078,
+      "reaction_N": 3580759.501882907,
+      "minimum_spectral_gap": 0.16965490940503133,
+      "relative_equilibrium_residual": 8.5941802024049e-15
+    },
+    {
+      "x": [
+        1.1586042823156222,
+        1.0251037622685784,
+        -0.08465568987408006,
+        -0.08268198779840821
+      ],
+      "role": "center",
+      "extra_adjoint": true,
+      "ks_MPa": 61.81810732436714,
+      "reaction_N": 3580831.693994215,
+      "minimum_spectral_gap": 0.17110271233168442,
+      "relative_equilibrium_residual": 9.780289653124161e-15
+    },
+    {
+      "x": [
+        1.1586042823156224,
+        1.0250435880571573,
+        -0.08454175015568968,
+        -0.08271662754092894
+      ],
+      "role": "center",
+      "extra_adjoint": true,
+      "ks_MPa": 61.81851592192405,
+      "reaction_N": 3580834.7027925295,
+      "minimum_spectral_gap": 0.17116963712051975,
+      "relative_equilibrium_residual": 7.0605198177830514e-15
+    },
+    {
+      "x": [
+        1.1586042823156224,
+        1.025042939021294,
+        -0.08453949099626513,
+        -0.08271797016183893
+      ],
+      "role": "center",
+      "extra_adjoint": true,
+      "ks_MPa": 61.818516633331974,
+      "reaction_N": 3580834.7646965464,
+      "minimum_spectral_gap": 0.17117060854513833,
+      "relative_equilibrium_residual": 1.1830409787368413e-14
+    }
+  ]
+}
