@@ -4,7 +4,7 @@ type: dataset
 title: "Replication data for Stress-driven isogeometric shape optimization at shell connections in ship structures"
 version: "1.5.0"
 date-released: 2026-12-01
-url: "https://doi.org/10.5281/zenodo.24490793"
+url: "https://doi.org/10.5281/zenodo.24705189"
 repository-code: "https://github.com/yaluji123/iga-ship-frame-shape-optimization-data"
 authors:
   - family-names: "Ji"
