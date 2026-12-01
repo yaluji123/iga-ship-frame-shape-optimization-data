@@ -6,7 +6,7 @@ The two plan shift allowances of 100 and 200 mm define numerical design domains.
 
 ## Table 5 and the hatch stress profiles
 
-- table11_responses.csv gives ten exact finite element response rows and their input SHA-256 hashes. The reported element size is the corner mesh target. Peak station indices start at one.
+- table11_responses.csv gives the ten path response rows and their input SHA-256 hashes. The reported element size is the corner mesh target. Peak station indices start at one.
 - figure13_stress_profiles.csv gives all 410 station records, each with the deck stress, both coaming face stresses and the larger face value plotted in the coaming panel of manuscript Figure 7. The figure uses lines for the 16.25 mm data. It plots every fifth station and the relevant peak from the 32.5 mm data using open symbols.
 - hatch_corner_results.json gives refined IGA responses, shape parameters, geometry and forming measures, optimization records and the same finite element samples. At each mesh and shape, the KS uses all 123 values in deck, first coaming face and second coaming face order. Its parameter is 0.5 per MPa.
 - The five geometry identifiers are initial, axis_100, local_100, axis_200 and local_200. Each mesh folder contains the exact Abaqus input, matching sampling mesh, shape metadata and registered results. Units are mm, N and MPa, except where explicitly indicated.
@@ -33,3 +33,8 @@ For a fixed shape, use hatch_iga.py with --level 2 --evaluate followed by the st
 The [repository index](../../README.md) links to the shell verification and design benchmark evidence in this dataset. The historical rights notice and release terms are in [LICENSE](../../LICENSE).
 
 The exponential sum in the aggregate stress can be partitioned into deck and coaming terms with `python -B analyze_stress_groups.py . stress_group_check.json`. The [matched search](matched_search/README.md) gives the independent state counts on the common level 0 model.
+
+
+## Junction stresses and projection derivatives
+
+The [junction and projection directory](junction_and_projection/README.md) provides the data for the two nodal peak columns of Table 5, Fig. 7(e,f), and the gradient comparison of Section 5.3.3.

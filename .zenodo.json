@@ -1,7 +1,7 @@
 {
   "title": "Replication data for Stress-driven isogeometric shape optimization at shell connections in ship structures",
   "upload_type": "dataset",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "creators": [
     {
       "name": "Ji, Yuheng",
@@ -24,7 +24,7 @@
       "affiliation": "State Key Laboratory of Ocean Engineering, Shanghai Jiao Tong University / School of Ocean and Civil Engineering, Shanghai Jiao Tong University"
     }
   ],
-  "description": "<p>Numerical evidence for shell verification, the single-edge cantilever, the flat T-beam, and the jointly reshaped hatch corner and coaming. The hatch directories include the registered shell finite element results, fixed-distance sampling replay, and matched adjoint and finite difference searches.</p>",
+  "description": "<p>Replication inputs and numerical records for shell and joint verification, the single-edge cantilever, the flat T-beam, and the jointly reshaped hatch corner and coaming. The hatch data include matched adjoint and finite difference searches, 90 mm fixed-distance sampling, comparisons of projection derivatives, and deck-junction and coaming-root stress peaks.</p>",
   "access_right": "open",
   "license": "other-closed",
   "keywords": [

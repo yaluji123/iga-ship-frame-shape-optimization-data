@@ -1,20 +1,27 @@
 cff-version: 1.2.0
-message: "Please cite this dataset when referring to these numerical records."
+message: Please cite the release-specific DOI given in the GitHub release notes.
 type: dataset
-title: "Replication data for Stress-driven isogeometric shape optimization at shell connections in ship structures"
-version: "1.5.0"
-date-released: 2026-12-01
-url: "https://doi.org/10.5281/zenodo.24705189"
-repository-code: "https://github.com/yaluji123/iga-ship-frame-shape-optimization-data"
-authors:
-  - family-names: "Ji"
-    given-names: "Yuheng"
-  - family-names: "Dai"
-    given-names: "Zhijie"
-  - family-names: "Wang"
-    given-names: "Deyu"
-  - family-names: "Wang"
-    given-names: "Yao"
-    affiliation: "Hudong-Zhonghua Shipbuilding (Group) Co., Ltd., Shanghai, China"
-  - family-names: "Li"
-    given-names: "Chuntong"
+title: Replication data for Stress-driven isogeometric shape optimization at shell
+  connections in ship structures
+repository-code: https://github.com/yaluji123/iga-ship-shell-connection-shape-optimization-data
+authors: &id001
+- family-names: Ji
+  given-names: Yuheng
+- family-names: Dai
+  given-names: Zhijie
+- family-names: Wang
+  given-names: Deyu
+- family-names: Wang
+  given-names: Yao
+  affiliation: Hudong-Zhonghua Shipbuilding (Group) Co., Ltd., Shanghai, China
+- family-names: Li
+  given-names: Chuntong
+references:
+- type: data
+  title: Replication data for Stress-driven isogeometric shape optimization at shell
+    connections in ship structures
+  authors: *id001
+  doi: 10.5281/zenodo.24705189
+url: https://doi.org/10.5281/zenodo.24490793
+version: 1.6.0
+date-released: '2026-12-01'
