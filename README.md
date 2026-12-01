@@ -24,6 +24,6 @@ The [data README](data/README.txt) lists verification commands for the shell and
 
 Yuheng Ji, Zhijie Dai, Deyu Wang, Yao Wang, and Chuntong Li (2026). *Replication data for Isogeometric shape optimization of trimmed ship-frame connections using consistent stress sensitivities*. Version 1.4.0. Zenodo.
 
-Use the version DOI linked from the [GitHub release](https://github.com/yaluji123/iga-ship-frame-shape-optimization-data/releases/tag/v1.4.0) for this snapshot. The [Zenodo concept DOI](https://doi.org/10.5281/zenodo.24490793) links the versions.
+Cite [Zenodo version 1.4.0](https://doi.org/10.5281/zenodo.24703714) for this snapshot. The [Zenodo concept DOI](https://doi.org/10.5281/zenodo.24490793) links the versions.
 
 The [citation file](CITATION.cff) gives the dataset authors. [LICENSE](LICENSE) records the rights terms and historical copyright notice for previously archived material.

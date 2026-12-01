@@ -4,12 +4,12 @@ type: dataset
 title: "Replication data for Isogeometric shape optimization of trimmed ship-frame connections using consistent stress sensitivities"
 version: "1.4.0"
 repository-code: "https://github.com/yaluji123/iga-ship-frame-shape-optimization-data"
-url: "https://doi.org/10.5281/zenodo.24490793"
+url: "https://doi.org/10.5281/zenodo.24703714"
 date-released: 2026-12-01
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.24490793"
-    description: "Zenodo concept DOI"
+    value: "10.5281/zenodo.24703714"
+    description: "Zenodo version DOI"
 authors:
   - family-names: "Ji"
     given-names: "Yuheng"
