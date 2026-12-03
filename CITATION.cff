@@ -1,27 +1,46 @@
 cff-version: 1.2.0
 message: Please cite the release-specific DOI given in the GitHub release notes.
 type: dataset
-title: Replication data for Stress-driven isogeometric shape optimization at shell
-  connections in ship structures
+title: Replication data for Stress-driven isogeometric shape optimization at shell connections in ship structures
 repository-code: https://github.com/yaluji123/iga-ship-shell-connection-shape-optimization-data
-authors: &id001
+authors:
 - family-names: Ji
   given-names: Yuheng
-- family-names: Dai
-  given-names: Zhijie
-- family-names: Wang
-  given-names: Deyu
+  affiliation: State Key Laboratory of Ocean Engineering, Shanghai Jiao Tong University, Shanghai 200240, China;
+    School of Ocean and Civil Engineering, Shanghai Jiao Tong University, Shanghai, 200240, China
 - family-names: Wang
   given-names: Yao
-  affiliation: Hudong-Zhonghua Shipbuilding (Group) Co., Ltd., Shanghai, China
+  affiliation: Hudong-Zhonghua Shipbuilding (Group) Co., Ltd., Shanghai, 201913, China
+- family-names: Wu
+  given-names: Qingcai
+  affiliation: CSSC Seago System Technology Co., Ltd., Shanghai, 201913, China
+- family-names: Ben
+  given-names: Anqing
+  affiliation: CSSC Seago System Technology Co., Ltd., Shanghai, 201913, China
+- family-names: Wang
+  given-names: Deyu
+  affiliation: State Key Laboratory of Ocean Engineering, Shanghai Jiao Tong University, Shanghai 200240, China;
+    School of Ocean and Civil Engineering, Shanghai Jiao Tong University, Shanghai, 200240, China
 - family-names: Li
   given-names: Chuntong
+  affiliation: State Key Laboratory of Ocean Engineering, Shanghai Jiao Tong University, Shanghai 200240, China;
+    School of Ocean and Civil Engineering, Shanghai Jiao Tong University, Shanghai, 200240, China
 references:
 - type: data
-  title: Replication data for Stress-driven isogeometric shape optimization at shell
-    connections in ship structures
-  authors: *id001
+  title: Replication data for Stress-driven isogeometric shape optimization at shell connections in ship structures
+  authors:
+  - family-names: Ji
+    given-names: Yuheng
+  - family-names: Dai
+    given-names: Zhijie
+  - family-names: Wang
+    given-names: Deyu
+  - family-names: Wang
+    given-names: Yao
+    affiliation: Hudong-Zhonghua Shipbuilding (Group) Co., Ltd., Shanghai, China
+  - family-names: Li
+    given-names: Chuntong
   doi: 10.5281/zenodo.24705189
 url: https://doi.org/10.5281/zenodo.24490793
-version: 1.6.0
-date-released: '2026-12-01'
+version: 1.6.1
+date-released: '2026-12-03'

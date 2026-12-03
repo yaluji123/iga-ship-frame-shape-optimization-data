@@ -1,27 +1,31 @@
 {
   "title": "Replication data for Stress-driven isogeometric shape optimization at shell connections in ship structures",
   "upload_type": "dataset",
-  "version": "1.6.0",
+  "version": "1.6.1",
   "creators": [
     {
       "name": "Ji, Yuheng",
-      "affiliation": "State Key Laboratory of Ocean Engineering, Shanghai Jiao Tong University / School of Ocean and Civil Engineering, Shanghai Jiao Tong University"
-    },
-    {
-      "name": "Dai, Zhijie",
-      "affiliation": "State Key Laboratory of Ocean Engineering, Shanghai Jiao Tong University / School of Ocean and Civil Engineering, Shanghai Jiao Tong University"
-    },
-    {
-      "name": "Wang, Deyu",
-      "affiliation": "State Key Laboratory of Ocean Engineering, Shanghai Jiao Tong University / School of Ocean and Civil Engineering, Shanghai Jiao Tong University"
+      "affiliation": "State Key Laboratory of Ocean Engineering, Shanghai Jiao Tong University, Shanghai 200240, China; School of Ocean and Civil Engineering, Shanghai Jiao Tong University, Shanghai, 200240, China"
     },
     {
       "name": "Wang, Yao",
-      "affiliation": "Hudong-Zhonghua Shipbuilding (Group) Co., Ltd., Shanghai, China"
+      "affiliation": "Hudong-Zhonghua Shipbuilding (Group) Co., Ltd., Shanghai, 201913, China"
+    },
+    {
+      "name": "Wu, Qingcai",
+      "affiliation": "CSSC Seago System Technology Co., Ltd., Shanghai, 201913, China"
+    },
+    {
+      "name": "Ben, Anqing",
+      "affiliation": "CSSC Seago System Technology Co., Ltd., Shanghai, 201913, China"
+    },
+    {
+      "name": "Wang, Deyu",
+      "affiliation": "State Key Laboratory of Ocean Engineering, Shanghai Jiao Tong University, Shanghai 200240, China; School of Ocean and Civil Engineering, Shanghai Jiao Tong University, Shanghai, 200240, China"
     },
     {
       "name": "Li, Chuntong",
-      "affiliation": "State Key Laboratory of Ocean Engineering, Shanghai Jiao Tong University / School of Ocean and Civil Engineering, Shanghai Jiao Tong University"
+      "affiliation": "State Key Laboratory of Ocean Engineering, Shanghai Jiao Tong University, Shanghai 200240, China; School of Ocean and Civil Engineering, Shanghai Jiao Tong University, Shanghai, 200240, China"
     }
   ],
   "description": "<p>Replication inputs and numerical records for shell and joint verification, the single-edge cantilever, the flat T-beam, and the jointly reshaped hatch corner and coaming. The hatch data include matched adjoint and finite difference searches, 90 mm fixed-distance sampling, comparisons of projection derivatives, and deck-junction and coaming-root stress peaks.</p>",
